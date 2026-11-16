@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("ConsoleBank")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+7ed40ca674f48116531a538b410f1b4fd07593db")]
 [assembly: System.Reflection.AssemblyProductAttribute("ConsoleBank")]
 [assembly: System.Reflection.AssemblyTitleAttribute("ConsoleBank")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
